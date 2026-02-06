@@ -41,3 +41,20 @@ nexus-app-architecture-design/
 1. **Clone the repository**
    ```bash
    git clone https://github.com/SatyamRaj2007/nexus_coder_world.git# nexus_coder_world
+   # Nexus App – Architecture Design
+
+This project demonstrates a **scalable frontend application architecture** using **React, TypeScript, and Vite**.  
+It follows clean coding practices, separation of concerns, and easy maintainability.
+
+---
+
+## 🌐 Live Deployment
+
+🚀 **Deployed on Netlify**  
+🔗 https://magenta-otter-3efeb5.netlify.app/
+
+---
+
+## 📁 Project Structure
+
+
